@@ -114,7 +114,6 @@ There is a lot going on in this one. I will break it down line-by-line
 
 `<intfield label='Your number here' name='myint'></intfield>` Then we create a new **IntField** with the name **myint**. The label on this field says **'Your number here'"**
 
----
 
 For anyone who is familiar with HTML, the markup looks kind of similar. The same concepts apply.
 
@@ -128,8 +127,18 @@ For this section, we will be adding the the c# MyWindow class again, create a ne
    // ...
    
    protected void MyCallback(Element elem, Event e) {
-      
+      Debug.Log("Value Changed!");
    }
    // ...
 
 ```
+
+Now, we have a callback that we can call with EditorX. _(The callback must return void and accept 2 arguments, an Element and an Event)_
+
+```html
+<div>
+   <intfield name='myint' change='MyCallback'></intfield>
+</div>
+```
+
+In this markup, we are creating an **IntField** by the name of **"myint"**. We are adding an event listener to the element so that every time the value in this field changes, the method **MyCallback** is called. So now anytime you change the value in the int field, "Value Changed!" will show in the Unity debug log. 
