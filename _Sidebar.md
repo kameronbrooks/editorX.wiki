@@ -1,4 +1,7 @@
 * [Home](Home)
 * [Your First Window](Your-First-Window)
 * [Elements](Elements)
+   * [textnode](Element-TextNode)
+   * [div](Element-Div)
+   * [img](Element-Img)
 * [Markup](Markup)
