@@ -1,2 +1,2 @@
 * [Home](Home)
-* [How To](Creating-Your-First-Window)
+* [Your First Window](Your-First-Window)
