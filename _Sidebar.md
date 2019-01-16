@@ -5,4 +5,5 @@
    * [div](Element-Div)
    * [img](Element-Img)
 * [Attributes](Attributes)
+   * [Style Attributes](Style-Attributes)
 * [Markup](Markup)
