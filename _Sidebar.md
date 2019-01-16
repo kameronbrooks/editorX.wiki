@@ -4,4 +4,5 @@
    * [textnode](Element-TextNode)
    * [div](Element-Div)
    * [img](Element-Img)
+* [Attributes](Attributes)
 * [Markup](Markup)
