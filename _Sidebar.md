@@ -6,4 +6,5 @@
    * [img](Element-Img)
 * [Attributes](Attributes)
    * [Style Attributes](Style-Attributes)
+   * [Functional Attributes](Functional-Attributes)
 * [Markup](Markup)
