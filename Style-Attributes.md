@@ -72,3 +72,85 @@ font-size="20"
 ```
 
 ---
+
+**Width**
+
+The width of the element, _(float)_
+
+```
+width="200"
+```
+
+---
+
+**Height**
+
+The height of the element, _(float)_
+
+```
+height="200"
+```
+
+---
+
+**Max-Width**
+
+The maximum width of the element, _(float)_
+
+```
+max-width="200"
+```
+
+---
+
+**Min-Width**
+
+The minimum width of the element, _(float)_
+
+```
+min-width="200"
+```
+
+---
+
+**Max-Height**
+
+The maximum height of the element, _(float)_
+
+```
+max-height="200"
+```
+
+---
+
+**Min-Height**
+
+The minimum height of the element, _(float)_
+
+```
+min-height="200"
+```
+
+---
+
+**Expand-Width**
+
+Controls whether the element expands to fill its parent
+
+```
+expand-width="true"
+expand-width="false"
+```
+
+---
+
+**Expand-Height**
+
+Controls whether the element expands to fill its parent
+
+```
+expand-height="true"
+expand-height="false"
+```
+
+---
