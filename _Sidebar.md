@@ -6,6 +6,8 @@
    * [img](Element-Img)
    * [toggle](Element-Toggle)
    * [enumpopup](Element-EnumPopup)
+   * [intslider](Element-IntSlider)
+   * [floatslider](Element-FloatSlider)
 * [Attributes](Attributes)
    * [Style Attributes](Style-Attributes)
    * [Functional Attributes](Functional-Attributes)
