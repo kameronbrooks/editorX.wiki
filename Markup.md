@@ -1,6 +1,6 @@
 ## Markup
 
-The markup language used with EditorX is a very loose generalized type of markup language, reminiscent of popular markup languages like HTML and XML. The document is broken up into **Tags** which represent elements in the document. 
+The markup language used with EditorX is a very loose generalized type of markup language, reminiscent of popular markup languages like HTML and XML. The document is broken up into **Tags** which represent elements in the window. 
 
 ### Tags
 
