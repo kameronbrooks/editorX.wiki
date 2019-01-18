@@ -14,5 +14,5 @@ The toggle element is a checkbox that represents the state of a Boolean variable
 **Unique Attributes**
 
 * value
-  * _(string) The value of the variable that the control represents._
+  * _(bool) The value of the variable that the control represents._
 
