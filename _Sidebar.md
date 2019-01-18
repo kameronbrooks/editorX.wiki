@@ -4,6 +4,7 @@
    * [textnode](Element-TextNode)
    * [div](Element-Div)
    * [img](Element-Img)
+   * [EnumPopup](Element-EnumPopup)
 * [Attributes](Attributes)
    * [Style Attributes](Style-Attributes)
    * [Functional Attributes](Functional-Attributes)
