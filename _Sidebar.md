@@ -8,6 +8,8 @@
    * [toggle](Element-Toggle)
    * [enumpopup](Element-EnumPopup)
    * [textfield](Element-TextField)
+   * [intfield](Element-IntField)
+   * [floatfield](Element-FloatField)
    * [intslider](Element-IntSlider)
    * [floatslider](Element-FloatSlider)
 * [Attributes](Attributes)
