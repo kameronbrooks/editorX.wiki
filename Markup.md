@@ -23,6 +23,22 @@ In between the opening and closing tags, you can put "child" tags or other conte
 <element> <subelement></subelement> </element>
 ```
 
+If the element has no children, you can also use a **singular tag** instead of an open-close pair. A singular tag opens and closes itself by adding a `/` (forward-slash) before the ending angle-bracket of the tag. 
+
+```xml
+<element />
+```
+
+This is good for any elements that cannot have children. This is a clearer and simpler representation for elements like inputs and buttons, where it does not make sense to have a place to put children elements inside.
+
+More examples:
+
+```xml
+<button value="ClickMe" click="Function1" />
+
+<textfield change="OnChange" />
+```
+
 ### Attributes
 
 Inside the opening tag, you can specify an element's **attributes**. **Attributes** are key-value pairs that specify data about the element that a tag represents. 
