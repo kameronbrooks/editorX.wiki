@@ -7,6 +7,7 @@
    * [img](Element-Img)
    * [toggle](Element-Toggle)
    * [enumpopup](Element-EnumPopup)
+   * [textfield](Element-TextField)
    * [intslider](Element-IntSlider)
    * [floatslider](Element-FloatSlider)
 * [Attributes](Attributes)
