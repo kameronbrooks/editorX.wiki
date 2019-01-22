@@ -25,7 +25,7 @@ background-color="#FFFFFFFF"
 
 **Background**
 
-The background Texture of the div
+The background Texture of the element
 
 ```
 background="Assets/MyPath/image.jpg"
