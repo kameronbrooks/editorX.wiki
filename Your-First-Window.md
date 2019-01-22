@@ -127,7 +127,8 @@ For this section, we will be adding the the c# MyWindow class again, create a ne
    // ...
    
    protected void MyCallback(Element elem, Event e) {
-      Debug.Log("Value Changed!");
+      
+      Debug.Log("Value Changed to " + elem.GetProperty("value"));
    }
    // ...
 
