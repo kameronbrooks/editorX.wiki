@@ -142,4 +142,4 @@ Now, we have a callback that we can call with EditorX. _(The callback must retur
 </div>
 ```
 
-In this markup, we are creating an **IntField** by the name of **"myint"**. We are adding an event listener to the element so that every time the value in this field changes, the method **MyCallback** is called. So now anytime you change the value in the int field, "Value Changed!" will show in the Unity debug log. 
+In this markup, we are creating an **IntField** by the name of **"myint"**. We are adding an event listener to the element so that every time the value in this field changes, the method **MyCallback** is called. So now anytime you change the value in the int field, "Value Changed to (value)" will show in the Unity debug log. 
