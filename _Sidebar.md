@@ -12,6 +12,7 @@
    * [floatfield](Element-FloatField)
    * [intslider](Element-IntSlider)
    * [floatslider](Element-FloatSlider)
+   * [colorfield](Element-ColorField)
    * [objectfield](Element-ObjectField)
    * [objecteditor](Element-ObjectEditor)
 * [Attributes](Attributes)
