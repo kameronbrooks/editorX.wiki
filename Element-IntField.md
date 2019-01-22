@@ -1,6 +1,6 @@
 ## IntField
 
-The textfield allows integer input
+The intfield allows integer input
 
 
 **Example**
