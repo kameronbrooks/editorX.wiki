@@ -18,4 +18,7 @@
 * [Attributes](Attributes)
    * [Style Attributes](Style-Attributes)
    * [Functional Attributes](Functional-Attributes)
+* [Pseudo-Elements](Pseudo-Elements)
+   * [head](Pseudo-Element-Head)
+   * [meta](Pseudo-Element-Meta)
 * [Markup](Markup)
