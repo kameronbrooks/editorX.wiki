@@ -41,6 +41,6 @@ This markup will create a list of 10 Vector3 objects, Each list item will show "
 **Unique Attributes**
 
 * type
-   * _(string) The name of the datatype that the listitem elements represent
+   * _(string)_ The name of the datatype that the listitem elements represent
 * count
-   * _(int) The size of the array
+   * _(int)_ The size of the array
