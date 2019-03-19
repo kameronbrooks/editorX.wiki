@@ -24,7 +24,7 @@ To access members of the target object, name the children of a listitem the same
 **Example**
 
 ```xml
-<list type="UnityEngine.Vector3" count="10">
+<list type="UnityEngine.Vector3">
    <listitem>
       Vector Data:
       <floatfield name="x" />
@@ -45,7 +45,7 @@ For each child element of the listitem element, editorX will try to find a membe
 If the child element is a button type, the name will correspond to a Method of the class. For Example if we add a button to the above class:
 
 ```xml
-<list type="UnityEngine.Vector3" count="10">
+<list type="UnityEngine.Vector3">
    <listitem>
       Vector Data:
       <floatfield name="x" />
