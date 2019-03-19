@@ -34,7 +34,7 @@ To access members of the target object, name the children of a listitem the same
 </list>
 ```
 
-This markup will create a list of 10 Vector3 objects, Each list item will show "Vector Data:" and then 3 float fields (to access each x,y and z fields of the vector)
+This markup will represent a list of Vector3 objects, Each list item will show "Vector Data:" and then 3 float fields (to access each x,y and z fields of the vector)
 
 - - -
 
@@ -42,5 +42,4 @@ This markup will create a list of 10 Vector3 objects, Each list item will show "
 
 * type
    * _(string)_ The name of the datatype that the listitem elements represent
-* count
-   * _(int)_ The size of the array
+
