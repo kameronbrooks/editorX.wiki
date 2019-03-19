@@ -36,6 +36,30 @@ To access members of the target object, name the children of a listitem the same
 
 This markup will represent a list of Vector3 objects, Each list item will show "Vector Data:" and then 3 float fields (to access each x,y and z fields of the vector)
 
+**Fields/Properties**
+
+For each child element of the listitem element, editorX will try to find a member of the class that has that name. In the example above, the floatfield named `x` will correspond to the `x` property in the Vector3 class. 
+
+**Methods**
+
+If the child element is a button type, the name will correspond to a Method of the class. For Example if we add a button to the above class:
+
+```xml
+<list type="UnityEngine.Vector3" count="10">
+   <listitem>
+      Vector Data:
+      <floatfield name="x" />
+      <floatfield name="y" />
+      <floatfield name="z" />
+      <textbutton name="Normalize" value="Normalize Me Captain!" />
+   </listitem>
+</list>
+```
+
+Clicking this button will call the `Normalize` Method on the instance of the Vector3 that that item represents.
+
+These elements can access, _public and private members_ on the target class. 
+
 - - -
 
 **Unique Attributes**
