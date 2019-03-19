@@ -11,6 +11,7 @@
    * [intfield](Element-IntField)
    * [floatfield](Element-FloatField)
    * [intslider](Element-IntSlider)
+   * [list](Element-List)
    * [floatslider](Element-FloatSlider)
    * [colorfield](Element-ColorField)
    * [objectfield](Element-ObjectField)
